@@ -21,7 +21,7 @@ function HomepageHeader() {
             className="button button--secondary button--lg"
             to="/docs/download"
           >
-            Get the Launcher
+            Get the Modpack
           </Link>
         </div>
         <br />
@@ -40,6 +40,9 @@ export default function Home(): ReactNode {
     >
       <HomepageHeader />
       <main></main>
+
+      <img src="/img/screenshot-1.png"></img>
+      <img src="/img/screenshot-2.png"></img>
     </Layout>
   );
 }
